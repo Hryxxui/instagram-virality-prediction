@@ -1,5 +1,5 @@
 # instagram-virality-prediction
-Predicting Viral Instagram Posts: A Comprehensive Study of Gradient Boosting on Severely Imbalanced Data
+A Data-Driven Approach to Predict Social Media Post Virality — course project for MATH 446 (Data Science with Python), USC, Fall 2025, by Meihui (Lily) Wu and Tracy He. Full write-up: Social_Media_post_virality_model.pdf
 ## Project Overview
 This project investigates the predictability of Instagram virality using machine learning. By analyzing 18,476 posts, we developed a system capable of identifying "viral" content—defined as posts in the 90th percentile of engagement—using only text captions and account metadata.
 The primary challenge addressed is the severe class imbalance (1:24.3 ratio), where only 3.95% of posts are viral. We implemented advanced gradient boosting techniques, dimensionality reduction, and custom threshold optimization to achieve actionable business insights.
